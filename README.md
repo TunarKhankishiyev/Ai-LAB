@@ -2,6 +2,10 @@
 
 A Keras-based image classification project using **Convolutional Neural Networks (CNNs)** to classify CIFAR-10 images into 10 categories. The project compares a baseline CNN with an improved residual CNN system and selects the final configuration using a held-out validation set.
 
+## Download
+
+[📥 Download the file from Google Drive](https://drive.google.com/uc?export=download&id=1LjTn9xyLdYF05dq_2rbCaaw6XtzAr5ST)
+
 <p align="center">
   <img src="assets/cifar10_samples.png" alt="Examples from the CIFAR-10 training dataset" width="85%">
 </p>
